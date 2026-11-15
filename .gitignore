@@ -1,0 +1,21 @@
+# Виртуальное окружение
+venv/
+.venv/
+env/
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Логи
+*.log
+logs/
+
+# IDE / ОС
+.idea/
+.vscode/
+.DS_Store
+
+# Результаты работы тестового клиента
+test_data/result_plot.png
